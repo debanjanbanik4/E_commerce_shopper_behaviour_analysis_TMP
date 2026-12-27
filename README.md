@@ -2,6 +2,8 @@
 
 # 🛒 E-Commerce Shopper Behaviour Analysis 
 
+**Data Analyst:** Debanjan Banik
+
 ## 🎯 Project Overview
 **Objectives**
 - **Primary Goal:** Perform Exploratory Data Analysis on an e-commerce shopper dataset
@@ -177,4 +179,3 @@ This project analyzed 1,000,000 shopper records through cleaning, visualization,
 ## Result
 A complete analysis workflow, with clear limits on what this dataset can support.
 
-**Data Analyst:** Debanjan Banik
