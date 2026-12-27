@@ -1,6 +1,6 @@
 # EDA_Project_ShopperBehaviour
 
-# 🛒 E-Commerce Shopper Behaviour Analysis - README
+# 🛒 E-Commerce Shopper Behaviour Analysis 
 
 ## 🎯 Project Overview
 **Objectives**
